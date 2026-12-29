@@ -68,27 +68,6 @@ const BrowserModal = ({intl, ...props}) => {
                         </button>
 
                     </Box>
-                    <div className={styles.faqLinkText}>
-                        <FormattedMessage
-                            defaultMessage="To learn more, go to the {previewFaqLink}."
-                            description="Invitation to try 3.0 preview"
-                            id="gui.unsupportedBrowser.previewfaq"
-                            values={{
-                                previewFaqLink: (
-                                    <a
-                                        className={styles.faqLink}
-                                        href="//scratch.mit.edu/3faq"
-                                    >
-                                        <FormattedMessage
-                                            defaultMessage="FAQ"
-                                            description="link to Scratch 3.0 FAQ page"
-                                            id="gui.unsupportedBrowser.previewfaqlinktext"
-                                        />
-                                    </a>
-                                )
-                            }}
-                        />
-                    </div>
                 </Box>
             </div>
         </ReactModal>

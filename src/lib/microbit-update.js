@@ -7,7 +7,13 @@ import keyMirror from 'keymirror';
 
 import log from './log.js';
 
-import hexUrl from '../generated/microbit-hex-url.cjs';
+// U1 fork: 不再在安装阶段从 downloads.scratch.mit.edu 下载 micro:bit 固件 hex（原 scripts/prepublish.mjs），
+// 需要固件更新能力时由部署方通过 window.U1_SCRATCH_CONFIG.microbitHexUrl 指定自托管地址。
+const getMicrobitHexUrl = () => (
+    (typeof window !== 'undefined' &&
+        window.U1_SCRATCH_CONFIG &&
+        window.U1_SCRATCH_CONFIG.microbitHexUrl) || ''
+);
 
 /**
  * @typedef {import('@microbit/microbit-universal-hex').IndividualHex} IndividualHex
@@ -75,6 +81,10 @@ const getHexVersion = hex => {
  * @throws {Error} If the hex file is not in universal format.
  */
 const getHexMap = async () => {
+    const hexUrl = getMicrobitHexUrl();
+    if (!hexUrl) {
+        throw new Error('micro:bit firmware URL is not configured');
+    }
     const response = await fetch(hexUrl);
     const hex = await response.text();
 

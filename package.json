@@ -14,7 +14,6 @@
     "build": "npm run clean && webpack",
     "clean": "rimraf ./build ./dist",
     "deploy": "touch build/.nojekyll && gh-pages -t -d build -m \"[skip ci] Build for $(git log --pretty=format:%H -n1)\"",
-    "prepublish": "node scripts/prepublish.mjs",
     "prune": "./prune-gh-pages.sh",
     "i18n:push": "tx-push-src scratch-editor interface translations/en.json",
     "i18n:src": "rimraf ./translations/messages/src && babel src > tmp.js && rimraf tmp.js && build-i18n-src ./translations/messages/src ./translations/",
@@ -144,8 +143,7 @@
     "web-audio-test-api": "0.5.2",
     "webpack": "5.96.1",
     "webpack-cli": "5.1.4",
-    "webpack-dev-server": "5.1.0",
-    "yauzl": "2.10.0"
+    "webpack-dev-server": "5.1.0"
   },
   "jest": {
     "setupFiles": [

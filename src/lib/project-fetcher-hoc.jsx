@@ -22,6 +22,7 @@ import {
 
 import log from './log';
 import storage from './storage';
+import hostConfig from './host-config';
 
 /* Higher Order Component to provide behavior for loading projects by id. If
  * there's no id, the default project is loaded.
@@ -135,8 +136,8 @@ const ProjectFetcherHOC = function (WrappedComponent) {
         setProjectId: PropTypes.func
     };
     ProjectFetcherComponent.defaultProps = {
-        assetHost: 'https://assets.scratch.mit.edu',
-        projectHost: 'https://projects.scratch.mit.edu'
+        assetHost: hostConfig.assetHost,
+        projectHost: hostConfig.projectHost
     };
 
     const mapStateToProps = state => ({

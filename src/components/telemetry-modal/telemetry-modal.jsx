@@ -147,15 +147,9 @@ class TelemetryModal extends React.PureComponent {
                     <p><FormattedMessage
                         {...messages.bodyText2}
                         values={{
-                            privacyPolicyLink: (<a
-                                className={styles.privacyPolicyLink}
-                                href="https://scratch.mit.edu/privacy_policy/"
-                                onClick={this.props.onShowPrivacyPolicy}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
+                            privacyPolicyLink: (<span className={styles.privacyPolicyLink}>
                                 <FormattedMessage {...messages.privacyPolicyLink} />
-                            </a>)
+                            </span>)
                         }}
                     /></p>
                     <Box className={styles.radioButtons}>

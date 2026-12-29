@@ -193,8 +193,7 @@ export default [
                 description="Message to help people connect to their micro:bit."
                 id="gui.extension.microbit.connectingMessage"
             />
-        ),
-        helpLink: 'https://scratch.mit.edu/microbit'
+        )
     },
     {
         name: 'LEGO MINDSTORMS EV3',
@@ -223,8 +222,7 @@ export default [
                 description="Message to help people connect to their EV3. Must note the PIN should be 1234."
                 id="gui.extension.ev3.connectingMessage"
             />
-        ),
-        helpLink: 'https://scratch.mit.edu/ev3'
+        )
     },
     {
         name: 'LEGO BOOST',
@@ -254,8 +252,7 @@ export default [
                 description="Message to help people connect to their BOOST."
                 id="gui.extension.boost.connectingMessage"
             />
-        ),
-        helpLink: 'https://scratch.mit.edu/boost'
+        )
     },
     {
         name: 'LEGO Education WeDo 2.0',
@@ -285,8 +282,7 @@ export default [
                 description="Message to help people connect to their WeDo."
                 id="gui.extension.wedo2.connectingMessage"
             />
-        ),
-        helpLink: 'https://scratch.mit.edu/wedo'
+        )
     },
     {
         name: 'Go Direct Force & Acceleration',
@@ -315,7 +311,6 @@ export default [
                 description="Message to help people connect to their force and acceleration sensor."
                 id="gui.extension.gdxfor.connectingMessage"
             />
-        ),
-        helpLink: 'https://scratch.mit.edu/vernier'
+        )
     }
 ];
